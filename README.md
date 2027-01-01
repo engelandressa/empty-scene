@@ -2,11 +2,9 @@
 
 Removes moving people from a video recorded on a tripod and creates a clean photo of the background.
 
-<!-- Add your before/after images to a docs/ folder, then remove these comment marks
 | Before | After |
 | --- | --- |
 | ![Before](docs/before.png) | ![After](docs/after.png) |
--->
 
 ## Web version
 
