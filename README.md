@@ -8,6 +8,14 @@ Removes moving people from a video recorded on a tripod and creates a clean phot
 | ![Before](docs/before.png) | ![After](docs/after.png) |
 -->
 
+## Web version
+
+The `web/` folder runs the same median technique in the browser with JavaScript. Videos are not uploaded to any server.
+
+**Live demo:** _paste your Vercel link here_
+
+To test locally, run `python -m http.server 8000 -d web` and open http://localhost:8000. To deploy on Vercel, set **Root Directory** to `web`.
+
 ## How it works
 
 The script takes about 40 frames spread across the video and calculates the **median** value of each pixel. The background stays still while people move, so the background is what remains.

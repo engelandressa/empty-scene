@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Empty Scene</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Empty Scene</h1>
+    <p class="sub">Remove moving people from a tripod video. Nothing is uploaded.</p>
+    <label for="file">Video file</label>
+    <input id="file" type="file" accept="video/*">
+    <button class="button" id="run">Create photo</button>
+    <p id="status" role="status"></p>
+    <div id="result" hidden>
+      <canvas id="canvas"></canvas>
+      <a class="button" id="download" download="empty.png">Download PNG</a>
+    </div>
+  </main>
+  <footer>
+    <p>Developed by Andressa Engel</p>
+    <a href="https://www.linkedin.com/in/andressa-engel/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/engelandressa" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://andressaengel.com/" target="_blank" rel="noopener">Website</a>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
