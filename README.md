@@ -10,7 +10,7 @@ Removes moving people from a video recorded on a tripod and creates a clean phot
 
 The `web/` folder runs the same median technique in the browser with JavaScript. Videos are not uploaded to any server.
 
-**Live demo:** _paste your Vercel link here_
+**Live demo:** https://empty-scene-web.vercel.app/
 
 To test locally, run `python -m http.server 8000 -d web` and open http://localhost:8000. To deploy on Vercel, set **Root Directory** to `web`.
 
